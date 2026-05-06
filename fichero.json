@@ -1,0 +1,31 @@
+{
+  "alumno1": {
+    "nombre": "Maria",
+    "apellidos": "Perez Gutierrez",
+    "fecha_nac": "2002-05-15",
+    "nota_final": 5.4
+   }, 
+
+   "alumno2": {
+    "nombre": "Juan",
+    "apellidos": "Alondra Blanco",
+    "fecha_nac": "2012-12-10",
+    "nota_final": 8.7
+   },
+
+   "convenio1": {
+    "fecha_inicio": "2023-01-01",
+    "fecha_fin": "2023-06-30",
+    "alumnos": ["alumno1", "alumno2"],
+    "num_horas": 60
+   },
+
+   "empresa1": {
+    "nombre": "Ayesa",
+    "direccion": "Calle, Marie Curie, 2",
+    "num_empleados": 345,
+    "convenios": ["convenio1"]
+   }
+
+}
+
